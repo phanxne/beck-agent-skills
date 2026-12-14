@@ -1,0 +1,22 @@
+{
+  "name": "AppIcon",
+  "fill": {
+    "light": [
+      "#17171C",
+      "#050507"
+    ]
+  },
+  "groups": [
+    {
+      "name": "Star",
+      "shadow": "chromatic",
+      "translucency": null,
+      "layers": [
+        {
+          "svg": "star.svg",
+          "glass": false
+        }
+      ]
+    }
+  ]
+}

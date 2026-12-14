@@ -1,0 +1,38 @@
+{
+  "name": "AppIcon",
+  "fill": {
+    "light": [
+      "#FFFFFF",
+      "#F1EEE7"
+    ],
+    "dark": [
+      "#1C1D22",
+      "#0E0F12"
+    ]
+  },
+  "groups": [
+    {
+      "name": "Nib",
+      "shadow": "neutral",
+      "translucency": null,
+      "layers": [
+        {
+          "svg": "nib.svg",
+          "glass": false,
+          "dark_fill": "#F4F2EC"
+        }
+      ]
+    },
+    {
+      "name": "Cursor",
+      "shadow": "neutral",
+      "translucency": null,
+      "layers": [
+        {
+          "svg": "cursor.svg",
+          "glass": false
+        }
+      ]
+    }
+  ]
+}

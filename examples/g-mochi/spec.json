@@ -1,0 +1,37 @@
+{
+  "name": "AppIcon",
+  "fill": {
+    "light": [
+      "#A99BF5",
+      "#6D4AE0"
+    ],
+    "dark": [
+      "#211A47",
+      "#0D0A20"
+    ]
+  },
+  "groups": [
+    {
+      "name": "Face",
+      "shadow": "none",
+      "translucency": null,
+      "layers": [
+        {
+          "svg": "face.svg",
+          "glass": false
+        }
+      ]
+    },
+    {
+      "name": "Body",
+      "shadow": "neutral",
+      "translucency": null,
+      "layers": [
+        {
+          "svg": "body.svg",
+          "glass": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "AppIcon",
+  "fill": {
+    "light": [
+      "#FF4FA3",
+      "#D5006D"
+    ],
+    "dark": [
+      "#4A0B2C",
+      "#1D0411"
+    ]
+  },
+  "groups": [
+    {
+      "name": "Q",
+      "shadow": "neutral",
+      "translucency": null,
+      "layers": [
+        {
+          "svg": "q.svg",
+          "glass": false
+        }
+      ]
+    }
+  ]
+}

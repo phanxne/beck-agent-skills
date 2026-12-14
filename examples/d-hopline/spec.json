@@ -1,0 +1,24 @@
+{
+  "name": "AppIcon",
+  "fill": {
+    "light": [
+      "#0FB36B"
+    ],
+    "dark": [
+      "#0B3A27"
+    ]
+  },
+  "groups": [
+    {
+      "name": "Route",
+      "shadow": "none",
+      "translucency": null,
+      "layers": [
+        {
+          "svg": "route.svg",
+          "glass": false
+        }
+      ]
+    }
+  ]
+}

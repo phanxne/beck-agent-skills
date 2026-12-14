@@ -1,0 +1,22 @@
+{
+  "name": "AppIcon",
+  "fill": {
+    "light": [
+      "#23252D",
+      "#0E0F12"
+    ]
+  },
+  "groups": [
+    {
+      "name": "Wave",
+      "shadow": "chromatic",
+      "translucency": null,
+      "layers": [
+        {
+          "svg": "wave.svg",
+          "glass": false
+        }
+      ]
+    }
+  ]
+}

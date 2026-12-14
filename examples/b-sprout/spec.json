@@ -1,0 +1,37 @@
+{
+  "name": "AppIcon",
+  "fill": {
+    "light": [
+      "#5BE08F",
+      "#0E9F5B"
+    ],
+    "dark": [
+      "#123524",
+      "#07160F"
+    ]
+  },
+  "groups": [
+    {
+      "name": "Leaves",
+      "shadow": "neutral",
+      "translucency": 0.45,
+      "layers": [
+        {
+          "svg": "leaves.svg",
+          "glass": true
+        }
+      ]
+    },
+    {
+      "name": "Stem",
+      "shadow": "neutral",
+      "translucency": 0.3,
+      "layers": [
+        {
+          "svg": "stem.svg",
+          "glass": true
+        }
+      ]
+    }
+  ]
+}

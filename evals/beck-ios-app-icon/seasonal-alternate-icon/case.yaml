@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: seasonal-alternate-icon
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A second Icon Composer bundle (Halloween themed) is created and included in the app target, ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES lists it and ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS is YES, the primary icon is untouched, Swift code using setAlternateIconName is provided, and the project builds.
